@@ -4,7 +4,7 @@
 </p>
 <br>
 
-[Download _Manicule_.](https://github.com/thomasvx/manicule/releases/download/v261121/manicule.exe)
+[Download _Manicule_.](https://github.com/thomasvx/manicule/releases/download/v261207/manicule.exe)
 
 <p align="center">
   <table>
